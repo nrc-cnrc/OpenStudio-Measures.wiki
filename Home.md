@@ -7,9 +7,9 @@ NRC's openstudio-measures repository contains measures, scripts, and other simul
 - Contributing/bug report
 
 # Table of Contents
-1. [Background on OpenStudio](# Background-on-OpenStudio)
-2. [Setting up and configuring the OpenStudio Server](#Setting up and configuring the OpenStudio Server)
-3. [Running the OpenStudio-Server](#Deploying OpenStudio-Server)
+1. [Background on OpenStudio](#Background-on-OpenStudio)
+2. [Set up and configure the OpenStudio Server](#set-up-and-configure-the-openStudio-server)
+3. [Running the OpenStudio-Server](#Deploying-OpenStudio-Server)
 
 # Background on OpenStudio
 OpenStudio is a collection of software and other tools for building energy modelling. It includes:
