@@ -29,3 +29,8 @@ The software develop kit for OpenStudio, facilitates the use of OpenStudio with/
 
 ### OpenStudio-Standards
 A ruby gem (library of code) that contains methods, variables that support automated (scripted) construction of OpenStudio models (.osm). This repo is intended to be used with our [branch](https://github.com/NREL/openstudio-standards/tree/nrcan_nrc) of the OpenStudio-Standards repository
+
+# Bug report
+**Do not post any security issues on the public repository!** See [SECURITY.md](SECURITY.md)
+1. Check the [existing issues](https://github.com/nrc-cnrc/OpenStudio-Measures/issues) and see if it's been identified
+2. If it has not been previously identified, [create a new issue](https://github.com/nrc-cnrc/OpenStudio-Measures/issues/new/choose)
