@@ -15,7 +15,7 @@ NRC's openstudio-measures repository contains measures, scripts, and other simul
 OpenStudio is a collection of software and other tools for building energy modelling. It includes:
 
 ### OpenStudio Application (GUI)
-What is most commonly referred to as just "OpenStudio". It is the user interface that provides access for general users to build models. At its core, it runs the EnergyPlus simulation engine. It is currently being developed and maintained by the OpenStudio Coalition (private organization).
+Most commonly referred to as just "OpenStudio". It is the user interface that provides access for general users to build models. At its core, it runs the EnergyPlus simulation engine. It is currently being developed and maintained by the OpenStudio Coalition (private organization).
 ### OpenStudio CLI
 The command line version of the OpenStudio Application, developed and maintained by NREL.
 ### OpenStudio SketchUp plugin 
