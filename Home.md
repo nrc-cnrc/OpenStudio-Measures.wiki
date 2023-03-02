@@ -2,14 +2,13 @@
 NRC's openstudio-measures repository contains measures, scripts, and other simulation environments used by NRC researchers for various activities. Most of these tools are used for large scale analyses; this wiki describes the steps to installing and using these tools.
 
 - Installation 
-- Using the measures
-- Setting up the OpenStudio-Server
+- Deploying the OpenStudio-Server
 - Contributing/bug report
 
 # Content of this wiki
 * [Background on OpenStudio](https://github.com/nrc-cnrc/OpenStudio-Measures/wiki/Background-on-OpenStudio)
 * [Set up and configure the OpenStudio Server](https://github.com/nrc-cnrc/OpenStudio-Measures/wiki/Set-up-and-configure-the-OpenStudio-Server)
-* [Running the OpenStudio Server](https://github.com/nrc-cnrc/OpenStudio-Measures/wiki/Deploying-OpenStudio-Server)
+* [Deploying the OpenStudio Server](https://github.com/nrc-cnrc/OpenStudio-Measures/wiki/Deploying-OpenStudio-Server)
 * [Bug report](#Bug-report)
 
 # Bug report
