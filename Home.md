@@ -6,7 +6,7 @@ NRC's openstudio-measures repository contains measures, scripts, and other simul
 - Setting up the OpenStudio-Server
 - Contributing/bug report
 
-# Wiki Contents
+# Wiki Content
 1. [Background on OpenStudio](#Background-on-OpenStudio)
 2. [Applying these measures]
 2. [Set up and configure the OpenStudio Server](https://github.com/nrc-cnrc/OpenStudio-Measures/wiki/Set-up-and-configure-the-OpenStudio-Server)
