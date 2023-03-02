@@ -1,3 +1,4 @@
+**Please complete the [initial set up](https://github.com/nrc-cnrc/OpenStudio-Measures/wiki/Set-up-and-configure-the-OpenStudio-Server) for the OpenStudio-Server, prior to following the steps below**
 
 1. Start Docker Desktop
 2. Open a git bash terminal at this [directory](https://github.com/nrc-cnrc/OpenStudio-Measures/tree/main/openstudio-server) and run the command:
