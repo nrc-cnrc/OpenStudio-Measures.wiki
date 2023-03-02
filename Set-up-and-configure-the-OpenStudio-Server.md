@@ -13,11 +13,11 @@ This repository contains measures and the files required to set up an OpenStudio
 
 
 # Configuring the OpenStudio-Server
-## Changing the fork of OpenStudio-Standards gem to be used
-- You may set the exact fork of OpenStudio-Standards by changing the address [here](https://gitlabc.nrc-cnrc.gc.ca/IBP/openstudio-measures/-/blob/devel/env.sh#L128) and the branch to use, [here](https://gitlabc.nrc-cnrc.gc.ca/IBP/openstudio-measures/-/blob/devel/env.sh#L37)
-## Setting the number of parallel simulations
-- You may set the number of workers (# of simulations to run in parallel) [here](https://gitlabc.nrc-cnrc.gc.ca/IBP/openstudio-measures/-/blob/devel/env.sh#L62)
-## Moving the server's VM image to another location
+### Changing the fork of OpenStudio-Standards gem to be used
+- Set the exact fork of OpenStudio-Standards by changing the address [here](https://gitlabc.nrc-cnrc.gc.ca/IBP/openstudio-measures/-/blob/devel/env.sh#L128) and the branch to use, [here](https://gitlabc.nrc-cnrc.gc.ca/IBP/openstudio-measures/-/blob/devel/env.sh#L37)
+### Setting the number of parallel simulations
+- Set the number of workers (# of simulations to run in parallel) [here](https://gitlabc.nrc-cnrc.gc.ca/IBP/openstudio-measures/-/blob/devel/env.sh#L62)
+### Moving the server's VM image to another location
 - run the following command to list all linux file systems
 
  `wsl -- list -v`
