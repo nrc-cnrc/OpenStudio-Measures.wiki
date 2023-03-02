@@ -1,5 +1,5 @@
 # NRC OpenStudio-Measures Repository 
-NRC's openstudio-measures repository contains measures, scripts, and other simulation environments used by NRC researchers for various activities. Most of these tools are used for large scale analyses; this wiki describes the steps to installing and using these tools.
+NRC's OpenStudio-Measures repository contains measures, scripts, and other simulation environments used by NRC researchers for various activities. Most of these tools are used for large scale analyses; this wiki describes the steps to installing and using these tools.
 
 - Installation 
 - Deploying the OpenStudio-Server
