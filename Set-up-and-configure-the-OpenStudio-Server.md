@@ -12,8 +12,10 @@ This repository contains measures and the files required to set up an OpenStudio
 
 
 
-# Configuring the OpenStudio-Server
+# Configuring the OpenStudio-Server (OPTIONAL)
+**If you're unsure if you need to change any of these settings, it's best to leave them at their default settings**
 ### Changing the fork or branch of the OpenStudio-Standards gem to be used
+
 - Set the exact fork of OpenStudio-Standards by changing the address [here](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/env.sh#L128) and the branch to use, [here](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/env.sh#L37)
 ### Setting the number of parallel simulations
 - Set the number of workers (# of simulations to run in parallel) [here](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/env.sh#L49)
