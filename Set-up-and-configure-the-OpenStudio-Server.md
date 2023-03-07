@@ -1,13 +1,14 @@
 This repository contains measures and the files required to set up an OpenStudio-Server. The instructions below describes how to use this repo to run the server.
 
 # Required software
-1. [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+1. [Docker Desktop](https://www.docker.com/products/docker-desktop/) 
 2. [Git](https://git-scm.com/downloads)
 
 # Initial setup for OpenStudio-Server
-1. Create a `.wslconfig` file according to [step 13](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/install_Docker_WSL2.md)
+1. After installing Docker and opening it for the first time on Windows, you may be prompted to download WSL2, follow the link provided or download the package (.msi) [here](https://learn.microsoft.com/en-us/windows/wsl/install-manual#step-4---download-the-linux-kernel-update-package)
+2. Create a `.wslconfig` file and set the max limit for RAM and # of processors (follow the template shown in [step 13](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/install_Docker_WSL2.md))
 
-2. Change the shared folder on the host machine to a location of your choice in the `env.sh` file [here](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/env.sh#L67)
+3. Change the shared folder on the host machine to a location of your choice in the `env.sh` file [here](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/env.sh#L67) (e.g. C-drive)
 
 
 
