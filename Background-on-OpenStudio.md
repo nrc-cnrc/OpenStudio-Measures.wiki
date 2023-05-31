@@ -3,7 +3,7 @@ OpenStudio is a collection of software and other tools for building energy model
 
 ## OpenStudio Application (GUI)
 Most commonly referred to as just "OpenStudio". It is the user interface that provides access for general users to build models. At its core, it runs the EnergyPlus simulation engine. It is currently being developed and maintained by the OpenStudio Coalition (private organization).
-### OpenStudio CLI
+## OpenStudio CLI
 The command line version of the OpenStudio Application, developed and maintained by NREL.
 ## OpenStudio SketchUp plugin 
 A plugin for SketchUp that allows building geometry and fenestration to be drawn graphically and then later exported as an OpenStudio model (.osm).
