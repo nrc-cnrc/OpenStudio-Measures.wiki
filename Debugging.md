@@ -6,7 +6,7 @@
 ##### 1. My simulation run ends up getting 'Killed' on my server, what could be the problem?
 
    - Answer: This is likely done by the kernel. The kernel might stop a process if it's running out of disk space or RAM when a reporting measure is run. Keep an eye on your machine's RAM as simulations run; if it hits 100% usage and then it fails, then it's likely the cause.
-   - Solutions:
+   - Actions:
       - Increase RAM allowance for the server
       - Optimize the measure
       - Limit the number of worker nodes (smaller number of simultaneous simulations means less RAM is needed)
