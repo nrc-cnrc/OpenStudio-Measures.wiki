@@ -1,1 +1,0 @@
-[Details on contributing to this repository](https://github.com/nrc-cnrc/OpenStudio-Measures/blob/main/CONTRIBUTING.md)
