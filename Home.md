@@ -7,12 +7,12 @@ NRC's OpenStudio-Measures repository contains measures, scripts, and other simul
 - Contributing/bug report
 
 # Table of contents
-1. [Background on OpenStudio](Background/Background on OpenStudio)
-2. [Set up the OpenStudio Server](Server/1. Setting up OpenStudio Server)
-3. [Configure the OpenStudio Server](Server/2. Configuring OpenStudio Server)
-4. [Deploying OpenStudio-Server](Server/3. Deploying OpenStudio-Server)
-5. [Bug report](Bug/Bug report)
+1. [Background on OpenStudio](Background-on-OpenStudio)
+2. [Set up the OpenStudio Server](Server/1.-Setting-up-OpenStudio-Server)
+3. [Configure the OpenStudio Server](Server/2.-Configuring-OpenStudio-Server)
+4. [Deploying OpenStudio-Server](Server/3.-Deploying-OpenStudio-Server)
+5. [Bug report](Bug/Bug-report)
 6. [Development cycle](Dev)
-7. [FAQ/Debugging](FAQ and Debugging)
+7. [FAQ/Debugging](FAQ-and-Debugging)
 
 
