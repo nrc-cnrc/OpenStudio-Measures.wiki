@@ -1,8 +1,8 @@
-# 1. Setting up OpenStudio Server
+# Setting up OpenStudio Server
 Basic instructions can be found in the server script folder's [README.md](../blob/devel/openstudio-server/README.md). 
 
 
-# 2. Configuring OpenStudio Server
+# Configuring OpenStudio Server
 Basic configurations are described [here](../blob/devel/openstudio-server/README.md). The following are advanced settings sometimes needed to accommodate development or testing of this repository or openstudio-standards.
  - Edit the env.sh file as required:
    - Define the shared folder for output files. This folder is typically located in a larger and slower drive than the one hosting docker (we use it to shift files out of the docker virtual drive). Set value of `docker_win_root`.
@@ -12,6 +12,6 @@ Basic configurations are described [here](../blob/devel/openstudio-server/README
 ```
 server_gems+=("openstudio-standards" "openstudio-standards" "nrcan_nrc")
 ```
-# 3. Deploying OpenStudio Server
+# Deploying OpenStudio Server
 
 Basic instructions for deploying the server can be found in this [README.md](../blob/devel/openstudio-server/README.md).
