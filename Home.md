@@ -13,6 +13,6 @@ NRC's OpenStudio-Measures repository contains measures, scripts, and other simul
 4. [Deploying OpenStudio-Server](OpenStudio-Server#deploying-openstudio-server)
 5. [Bug report](Bug-report)
 6. [Development cycle](Development-cycle)
-7. [FAQ/Debugging](FAQ-and-Debugging)
+7. [FAQ/Debugging](OpenStudio-Server#FAQ-and-Debugging)
 
 
