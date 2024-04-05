@@ -1,5 +1,5 @@
 # Setting up OpenStudio Server
-Basic instructions can be found in the server script folder's [README.md](../blob/devel/openstudio-server/README.md). 
+Basic instructions can be found in the server script folder's [README.md](https://github.com/nrc-cnrc/OpenStudio-Measures/tree/main/openstudio-server#readme). 
 
 
 # Configuring OpenStudio Server
